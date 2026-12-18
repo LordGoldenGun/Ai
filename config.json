@@ -1,11 +1,11 @@
 {
   "series": {
-    "name": "MY SERIES",
-    "hero": "Kai",
-    "hashtag": "#myseries"
+    "name": "TWELVE ROOMS",
+    "hero": "Wren",
+    "hashtag": "#twelverooms"
   },
   "instagram": {
-    "username": "IL_TUO_ACCOUNT",
+    "username": "daily.ciffhangers",
     "user_id": "ID_1784_DEL_TUO_ACCOUNT",
     "api_host": "https://graph.facebook.com",
     "api_version": "v26.0"
@@ -20,7 +20,7 @@
   "auto_publish": true,
   "ai_label": true,
   "money": {
-    "per_follower": 10,
+    "per_follower": 4,
     "per_like": 1,
     "followers_at_start": 0
   },
@@ -64,12 +64,12 @@
   "publish_time_utc": "23:45",
   "require_review": true,
   "counter": {
-    "label": "CASH",
-    "prefix": "$",
-    "suffix": "",
-    "suffix_one": "",
-    "unit_name": "dollars",
-    "coin": "$",
-    "meaning": "real money the hero can earn, spend, invest or lose; the audience bonus is support from fans"
+    "label": "GUESTS",
+    "prefix": "",
+    "suffix": " GUESTS",
+    "suffix_one": " GUEST",
+    "unit_name": "guests",
+    "coin": "+",
+    "meaning": "guests checked in at the Starlite Motor Court; they pay, complain, break things and ask about Room 9; the motel needs 10,000 before the bank deadline"
   }
 }
