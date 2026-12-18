@@ -25,17 +25,22 @@ DEFAULT_LOOK = (
     "the left sleeve, ripped dark jeans, dirty white sneakers, olive-green canvas backpack with a tan star patch"
 )
 FRAMING = (
-    " Composition: vertical portrait, the main subject and his face in the central area; keep the top 15% of the "
-    "picture free of important details and nothing important in the bottom 20%. His eyes, when visible, are open "
+    " Composition: vertical portrait, the main subject and their face in the central area; keep the top 15% of the "
+    "picture free of important details and nothing important in the bottom 20%. Eyes, when visible, are open "
     "and clearly drawn. No text, no letters, no numbers, no logos, no watermarks."
 )
+# La serie puo' avere il suo stile e il suo protagonista: config.json -> "visual" (style, identity, look)
+_VIS = config().get("visual") or {}
+STYLE = (_VIS.get("style") or STYLE).rstrip() + " "
+IDENTITY = (_VIS.get("identity") or IDENTITY).rstrip() + " "
+DEFAULT_LOOK = _VIS.get("look") or DEFAULT_LOOK
 
 
 def outfit_text(look, changed):
     if changed:
-        return (f"He now wears a NEW outfit (do NOT copy the clothes of the reference images): {look}. "
+        return (f"The main character now wears a NEW outfit (do NOT copy the clothes of the reference images): {look}. "
                 "Only the face, hair and body come from the references. ")
-    return f"He wears: {look}. "
+    return f"The main character wears: {look}. "
 
 
 def make_images(n):
@@ -77,7 +82,11 @@ def make_images(n):
         else:
             use_refs = refs[:4]
             outfit = outfit_text(cur_look, bool(look.get("description")) and ref_paths == cfg["character_refs"])
-        full = STYLE + IDENTITY + outfit + "Scene: " + prompt + FRAMING
+        if s.get("character", True):
+            full = STYLE + IDENTITY + outfit + "Scene: " + prompt + FRAMING
+        else:  # inquadratura senza protagonista (un oggetto, un luogo)
+            full = STYLE + "Scene: " + prompt + FRAMING
+            use_refs = []
         log(f"  immagine {s['image']}{' (nuovo outfit)' if wears_new else ''}: {prompt[:70]}...")
         make_image(oc["image_model"], full, use_refs, out, size=oc["image_size"], quality=oc["image_quality"])
     if new_look:

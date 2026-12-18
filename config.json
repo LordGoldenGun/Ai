@@ -53,11 +53,13 @@
   "character_refs": [],
   "voice": {
     "tts": "kokoro",
-    "kokoro_voice": "am_fenrir",
-    "kokoro_speed": 1.08,
-    "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+    "kokoro_voice": "af_heart",
+    "kokoro_speed": 1.05,
+    "voice_fx": "",
     "voice_delay": 0.08,
-    "scene_pad": 0.22
+    "scene_pad": 0.22,
+    "voice": "en-US-AvaNeural",
+    "voice_rate": "-5%"
   },
   "next_episode_note": "",
   "min_hours_between_episodes": 20,
@@ -71,5 +73,10 @@
     "unit_name": "guests",
     "coin": "+",
     "meaning": "guests checked in at the Starlite Motor Court; they pay, complain, break things and ask about Room 9; the motel needs 10,000 before the bank deadline"
+  },
+  "visual": {
+    "style": "1980s film photo look, grain, warm faded colours, flash lighting, vertical 9:16.",
+    "identity": "The main character is Wren, EXACTLY the same young woman as in the reference images (if any): 26, slim build, deep-brown skin, short natural hair in a high puff, a small gap between her front teeth, one amber eye (left) and one dark brown eye (right). Keep her face, hair and proportions identical in every picture.",
+    "look": "bright green knit scarf always around her neck, faded blue denim jacket over a plain white T-shirt, black jeans, worn tan work boots, a ring of old brass motel keys with red plastic fobs clipped to her belt"
   }
 }

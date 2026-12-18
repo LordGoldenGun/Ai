@@ -1,0 +1,424 @@
+{
+  "episode": 1,
+  "day_label": "NIGHT 1",
+  "series_name": "TWELVE ROOMS",
+  "hero": "Wren",
+  "tts": "kokoro",
+  "kokoro_voice": "af_heart",
+  "kokoro_speed": 1.05,
+  "voice_fx": "",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "voice": "en-US-AvaNeural",
+  "voice_rate": "-5%",
+  "net_worth": 0,
+  "caption_mode": "words",
+  "stats": {
+    "home": "MOTEL",
+    "job": "NIGHT AIDE"
+  },
+  "music": "synth",
+  "music_level": 0.13,
+  "ad_safe": false,
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "Someone left a *key* on Room 9.",
+      "camera": {
+        "zoom": [
+          1.6,
+          1.75
+        ],
+        "focus": [
+          0.55,
+          0.5
+        ]
+      },
+      "image_prompt": "Night at an old 1960s roadside motel in the desert. The main character is seen from behind, half body, holding a flashlight, facing a closed corner motel room door with curtains drawn; a single brass key on a red plastic fob hangs from the OUTSIDE doorknob; a thin warm light glows under the door.",
+      "sfx": "hit",
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "I INHERITED A MOTEL. YOU DECIDE.",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind. I'm *Wren*. Twenty-six. *$312* to my name.",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Wide shot at dusk of an empty L-shaped 1960s desert motel with twelve doors facing a gravel lot, an empty swimming pool and a tall flickering pink neon star sign with no letters. The main character is seen from behind, standing in the lot, holding a duffel bag.",
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.3,
+          "label": "IN THE BANK",
+          "value": "$312",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "image": "02.png",
+      "narration": "My great-aunt left me a *motel*.",
+      "camera": {
+        "zoom": [
+          1.5,
+          1.6
+        ],
+        "focus": [
+          0.5,
+          0.3
+        ]
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "at": 0.3,
+          "text": "THE STARLITE MOTOR COURT"
+        }
+      ]
+    },
+    {
+      "image": "03.png",
+      "narration": "Twelve rooms. One huge *bank debt*.",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Medium shot inside a small dusty 1960s motel office at night: wood-panel walls, a brass desk bell, an old desk lamp, a wooden key board on the wall. The main character stands behind the counter reading a folded letter, worried expression, face clearly visible.",
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.3,
+          "label": "BANK DEADLINE",
+          "value": "NEXT SUMMER",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "image": "03.png",
+      "narration": "Fill it with *10,000 guests*... or lose it.",
+      "camera": {
+        "zoom": [
+          1.5,
+          1.65
+        ],
+        "focus": [
+          0.5,
+          0.6
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.3,
+          "label": "GOAL",
+          "value": "10,000 GUESTS",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "image": "02.png",
+      "narration": "Every follower sends me *four guests*.",
+      "camera": {
+        "zoom": [
+          1.1,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.3,
+          "label": "+1 FOLLOWER",
+          "value": "+4 GUESTS",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "image": "02.png",
+      "narration": "Every like sends *one*.",
+      "camera": {
+        "zoom": [
+          1.3,
+          1.4
+        ],
+        "focus": [
+          0.5,
+          0.6
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.3,
+          "label": "+1 LIKE",
+          "value": "+1 GUEST",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "image": "05.png",
+      "narration": "Her will has one rule *underlined*.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Detail shot of an old leather guest ledger lying open on a dusty wooden motel counter, pages of faded blurry handwriting that cannot be read, a brass desk bell beside it, warm desk-lamp light, a dried desert flower pressed between the pages.",
+      "character": false
+    },
+    {
+      "image": "05.png",
+      "narration": "*Never* open Room 9.",
+      "camera": {
+        "zoom": [
+          1.5,
+          1.7
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "sfx": "hit",
+      "overlays": [
+        {
+          "type": "alert",
+          "at": 0.3,
+          "text": "NEVER OPEN ROOM 9"
+        }
+      ]
+    },
+    {
+      "image": "04.png",
+      "narration": "Twelve rooms. So, twelve *keys*.",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Close-up of the main character's hands holding a large ring of old brass motel keys with red plastic fobs, counting them; one hook on the ring is clearly empty. A faded blue denim sleeve and the end of the green knit scarf are visible. Warm desk-lamp light, dusty wooden counter."
+    },
+    {
+      "image": "04.png",
+      "narration": "I count them. *Eleven*.",
+      "camera": {
+        "zoom": [
+          1.4,
+          1.6
+        ],
+        "focus": [
+          0.55,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "at": 0.3,
+          "text": "ONLY 11 KEYS"
+        }
+      ]
+    },
+    {
+      "image": "03.png",
+      "narration": "Room 9's key is *gone*.",
+      "camera": {
+        "zoom": [
+          1.6,
+          1.75
+        ],
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "At *3 AM*, the office bell rings.",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Close-up portrait at night under harsh camera flash: the main character looks off-camera toward something frightening, lips parted, tense; both eyes clearly visible, one amber and one dark brown. A dark motel walkway behind her.",
+      "sfx": "hit"
+    },
+    {
+      "image": "02.png",
+      "narration": "The lot is *empty*.",
+      "camera": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "focus": [
+          0.5,
+          0.6
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "Then I see *Room 9*.",
+      "camera": {
+        "zoom": [
+          1.02,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "Its key hangs on the *outside*.",
+      "camera": {
+        "zoom": [
+          1.7,
+          1.9
+        ],
+        "focus": [
+          0.6,
+          0.55
+        ]
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "at": 0.3,
+          "text": "KEY 9 IS BACK"
+        }
+      ]
+    },
+    {
+      "image": "06.png",
+      "narration": "And the light under the door... is *on*.",
+      "camera": {
+        "zoom": [
+          1.4,
+          1.55
+        ],
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "",
+      "camera": {
+        "zoom": [
+          1.1,
+          1.2
+        ],
+        "focus": [
+          0.5,
+          0.7
+        ]
+      },
+      "duration": 2.6,
+      "overlays": [
+        {
+          "type": "card",
+          "at": 0.1,
+          "label": "SEND THIS",
+          "value": "to the friend who'd open that door",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "image": "06.png",
+      "narration": "Do I *take the key*... or *leave it*?",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "What do I do? Comment *A* or *B*. Your vote decides *Part 2*.",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.5,
+      "cta": {
+        "title": "what would you do?",
+        "options": [
+          {
+            "label": "TAKE IT",
+            "sub": "I get inside... but whoever hung it will know"
+          },
+          {
+            "label": "LEAVE IT",
+            "sub": "Safe tonight... but someone else has a key"
+          }
+        ],
+        "footer": "tomorrow · part 2",
+        "fans_note": "tag friends in the comments → top fans in part 2"
+      }
+    }
+  ],
+  "instagram_caption": "Night 1. I inherited a 12-room motel... and one rule: never open Room 9. 🔑\n\nGUESTS: 0 / 10,000\nEvery follower = 4 guests, every like = 1 guest.\nWhat do I do? TAKE IT or LEAVE IT? Your vote decides Part 2. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n\n#twelverooms #mysterystory #horrorstory #aistory"
+}
